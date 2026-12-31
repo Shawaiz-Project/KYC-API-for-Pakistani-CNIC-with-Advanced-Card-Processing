@@ -1,5 +1,7 @@
 # 🇵🇰 Pakistani CNIC KYC API
 
+[docs](docs) · [Django Api](Django%20Api) · [Frontend](Frontend) · [benchmarks](benchmarks)
+
 > **Privacy-conscious CNIC document-processing and KYC workflow platform for Pakistan**
 
 A production-oriented **Django REST API + React/TypeScript application** for processing Pakistani CNIC documents through controlled image preprocessing, OCR, structured field extraction, validation, document-quality analysis, and configurable KYC review workflows.
